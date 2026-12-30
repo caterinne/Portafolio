@@ -2,291 +2,187 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-
-    <!-- Fix zoom Apple/Safari/Chrome -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-
-    <title>Portafolio - Caterinne Avendaño</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Caterinne Avendaño | Desarrolladora Full Stack</title>
+    <meta name="description" content="Desarrolladora Full Stack en web, backend y mobile. Proyectos con React, Next.js, Node.js, NestJS e IA aplicada.">
+    <meta name="theme-color" content="#6b0b2c">
+    <link rel="canonical" href="https://caterinne.github.io/Portafolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CL">
+    <meta property="og:url" content="https://caterinne.github.io/Portafolio/">
+    <meta property="og:title" content="Caterinne Avendaño | Desarrolladora Full Stack">
+    <meta property="og:description" content="Llevo ideas desde el requerimiento hasta el producto.">
+    <meta property="og:image" content="https://caterinne.github.io/Portafolio/img/compartir.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
+    <a class="skip-link" href="#contenido">Ir al contenido</a>
 
-    <!-- HEADER -->
-    <header>
-        <h1>Caterinne Avendaño Peredo</h1>
-        <p>Estudiante de Ingeniería Civil Informática</p>
-        <p class="email">cestefania.ap@gmail.com</p>
+    <header class="site-header">
+        <div class="site-header__inner">
+            <span>Caterinne Avendaño</span>
+            <nav class="site-nav" aria-label="Principal">
+                <a href="#calos">calOS</a>
+                <a href="#pulso">Pulso</a>
+                <a href="#experiencia">Experiencia</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
     </header>
 
-
-    <!-- SOBRE MI -->
-    <section class="about-section fade-in">
-        <h2 class="about-title">Sobre mí</h2>
-        <p class="about-text">
-            Soy una estudiante de Ingeniería Civil Informática con experiencia en desarrollo web y móvil,
-            utilizando tecnologías como Angular, React, Firebase y Node.js. Me apasiona crear soluciones
-            tecnológicas que resuelvan problemas reales y mejoren procesos manuales mediante plataformas
-            digitales intuitivas y eficientes.
-        </p>
-    </section>
-
-
-    <!-- TECNOLOGÍAS -->
-    <section class="tech-section fade-in">
-        <h2 class="tech-title">Tecnologías y Herramientas</h2>
-
-        <div class="tech-grid">
-
-            <!-- FRONTEND -->
-            <div class="tech-card">
-                <h3 class="tech-subtitle">
-                    <i data-lucide="layout-dashboard" class="tech-icon-title"></i>
-                    Frontend
-                </h3>
-
-                <div class="tech-icons">
-
-                    <div class="tech-icon" data-tooltip="Angular">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg">
+    <main id="contenido">
+        <!-- PRESENTACIÓN -->
+        <section class="field field--wine hero">
+            <div class="field__inner">
+                <div class="rail"><span class="rail__fill"></span></div>
+                <div>
+                    <h1 class="node node--large">Llevo ideas desde el requerimiento hasta el producto.</h1>
+                    <p class="lead">Desarrolladora Full Stack en web, backend y mobile. Uso IA para resolver problemas reales, siempre con revisión humana.</p>
+                    <div class="actions">
+                        <a class="button" href="#calos">Ver proyectos</a>
+                        <a class="button button--outline" href="#contacto">Contactarme</a>
                     </div>
-
-                    <div class="tech-icon" data-tooltip="React">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
-                    </div>
-
-                    <div class="tech-icon" data-tooltip="Vite">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg">
-                    </div>
-
-                    <div class="tech-icon" data-tooltip="TypeScript">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
-                    </div>
-
-                    <div class="tech-icon" data-tooltip="HTML5">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
-                    </div>
-
-                    <div class="tech-icon" data-tooltip="CSS3">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
-                    </div>
-
+                </div>
+                <div class="hero__phones">
+                    <img src="img/calos/hoy-oscuro.webp" width="520" height="1125" alt="calOS en modo oscuro, con las calorías del día">
+                    <img src="img/pulso/inicio-movil.webp" width="520" height="1125" alt="Inicio de Pulso en el teléfono">
                 </div>
             </div>
+        </section>
 
+        <!-- CALOS -->
+        <section class="field field--blue" id="calos">
+            <div class="field__inner">
+                <div class="rail"><span class="rail__fill"></span></div>
+                <h2 class="project-name node node--large">calOS</h2>
+                <p class="summary">Comer, planificar y comprar, conectados en una sola app.</p>
 
-            <!-- BACKEND -->
-            <div class="tech-card">
-                <h3 class="tech-subtitle">
-                    <i data-lucide="server" class="tech-icon-title"></i>
-                    Backend
-                </h3>
-
-                <div class="tech-icons">
-
-                    <div class="tech-icon" data-tooltip="Node.js">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
+                <article class="step">
+                    <div>
+                        <h3 class="node">El problema</h3>
+                        <p>Saber qué comer, qué falta en casa y cuánto se ha gastado suele estar repartido en varias partes. En calOS, lo que planificas pasa a la lista del súper.</p>
                     </div>
+                    <img class="shot" loading="lazy" src="img/calos/hoy.webp" width="1200" height="900" alt="Pantalla Hoy de calOS con las calorías restantes y la próxima comida">
+                </article>
 
-                    <div class="tech-icon" data-tooltip="Express.js">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg">
+                <article class="step">
+                    <div>
+                        <h3 class="node">La decisión</h3>
+                        <p>La IA propone, la persona decide. El menú semanal no se guarda hasta que lo revisas.</p>
                     </div>
+                    <img class="shot" loading="lazy" src="img/calos/propuesta-semanal.webp" width="1200" height="900" alt="Propuesta de menú semanal con opciones para cambiar cada plato">
+                </article>
 
-                    <div class="tech-icon" data-tooltip="Firebase Auth & Functions">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg">
+                <article class="step">
+                    <div>
+                        <h3 class="node">El resultado</h3>
+                        <p>Escanear un producto, leer su etiqueta desde una foto y comprar pasillo por pasillo.</p>
                     </div>
-
-                    <div class="tech-icon" data-tooltip="Postman">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg">
+                    <div class="phones">
+                        <img loading="lazy" src="img/calos/escaner.webp" width="520" height="1125" alt="Escáner de código de barras">
+                        <img loading="lazy" src="img/calos/etiqueta.webp" width="520" height="1125" alt="Valores nutricionales leídos desde una foto">
+                        <img loading="lazy" src="img/calos/modo-super.webp" width="520" height="1125" alt="Compra organizada por pasillos">
                     </div>
+                </article>
 
-                </div>
+                <article class="step">
+                    <div>
+                        <h3 class="node">En video</h3>
+                        <p>Un recorrido de 69 segundos por la app, con música de fondo.</p>
+                    </div>
+                    <video class="shot" controls playsinline preload="none" width="1280" height="720" poster="img/calos/portada-video.webp" aria-label="Recorrido por calOS, con música y sin narración">
+                        <source src="video/calos.mp4" type="video/mp4">
+                    </video>
+                </article>
+
+                <p class="tech">Next.js, React, TypeScript, PostgreSQL y Gemini</p>
             </div>
+        </section>
 
+        <!-- PULSO -->
+        <section class="field field--sage" id="pulso">
+            <div class="field__inner">
+                <div class="rail"><span class="rail__fill"></span></div>
+                <h2 class="project-name node node--large">Pulso</h2>
+                <p class="summary">Salud, hábitos, proyectos y finanzas en un mismo lugar.</p>
 
-            <!-- BASES DE DATOS -->
-            <div class="tech-card">
-                <h3 class="tech-subtitle">
-                    <i data-lucide="database" class="tech-icon-title"></i>
-                    Bases de Datos
-                </h3>
-
-                <div class="tech-icons">
-
-                    <div class="tech-icon" data-tooltip="MongoDB">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg">
+                <article class="step">
+                    <div>
+                        <h3 class="node">El problema</h3>
+                        <p>El día tiene muchas partes y cada una vive en una app distinta. El inicio de Pulso reúne lo que importa hoy.</p>
                     </div>
-
-                    <div class="tech-icon" data-tooltip="Firestore">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg">
+                    <div class="shot-pair">
+                        <img class="shot" loading="lazy" src="img/pulso/inicio.webp" width="1300" height="1171" alt="Inicio de Pulso con pasos, hábitos, balance y tareas">
+                        <img class="shot" loading="lazy" src="img/pulso/habitos-movil.webp" width="520" height="1125" alt="Hábitos en el teléfono, en modo oscuro">
                     </div>
+                </article>
 
-                    <div class="tech-icon" data-tooltip="SQL Server / SSMS">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg">
+                <article class="step">
+                    <div>
+                        <h3 class="node">El resultado</h3>
+                        <p>Movimientos, metas de ahorro y cuotas con proyección a seis meses, en una aplicación instalable.</p>
                     </div>
+                    <img class="shot" loading="lazy" src="img/pulso/tarjetas.webp" width="1300" height="1142" alt="Tarjetas y cuotas con proyección a seis meses">
+                </article>
 
-                    <div class="tech-icon" data-tooltip="Azure SQL">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg">
+                <article class="step">
+                    <div>
+                        <h3 class="node">En video</h3>
+                        <p>Un recorrido de 69 segundos por la app, con música de fondo.</p>
                     </div>
+                    <video class="shot" controls playsinline preload="none" width="1280" height="720" poster="img/pulso/portada-video.webp" aria-label="Recorrido por Pulso, con música y sin narración">
+                        <source src="video/pulso.mp4" type="video/mp4">
+                    </video>
+                </article>
 
-                </div>
+                <p class="tech">Next.js, React, TypeScript, PostgreSQL, Drizzle y n8n</p>
             </div>
+        </section>
 
-
-            <!-- CLOUD -->
-            <div class="tech-card">
-                <h3 class="tech-subtitle">
-                    <i data-lucide="cloud" class="tech-icon-title"></i>
-                    Cloud & Herramientas
-                </h3>
-
-                <div class="tech-icons">
-
-                    <div class="tech-icon" data-tooltip="GitHub">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
-                    </div>
-
-                    <div class="tech-icon" data-tooltip="Git">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
-                    </div>
-
-                    <div class="tech-icon" data-tooltip="Microsoft Azure">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg">
-                    </div>
-
-                    <div class="tech-icon" data-tooltip="Google Cloud">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg">
-                    </div>
-
-                </div>
+        <!-- EXPERIENCIA -->
+        <section class="field field--white" id="experiencia">
+            <div class="field__inner">
+                <div class="rail"><span class="rail__fill"></span></div>
+                <h2 class="section-title node node--large">Experiencia</h2>
+                <ul class="timeline">
+                    <li>
+                        <span>Marzo 2026 a hoy</span>
+                        <h3>HazloÁgil, desarrolladora Full Stack</h3>
+                        <p>Plataforma de agentes de IA, del requerimiento al pull request. Soluciones web, backend y mobile con Next.js, NestJS, Oracle y React Native. Lideré proyectos y guié a estudiantes en práctica.</p>
+                    </li>
+                    <li>
+                        <span>Enero a marzo 2026</span>
+                        <h3>HazloÁgil, práctica profesional</h3>
+                        <p>ERP con asistente de IA para la toma de decisiones.</p>
+                    </li>
+                    <li>
+                        <span>Egresada 2026</span>
+                        <h3>Universidad Católica del Maule</h3>
+                        <p>Ingeniería Civil Informática.</p>
+                    </li>
+                </ul>
+                <p class="note">calOS y Pulso se muestran con datos ficticios. Su código es privado y puedo mostrarlo en una entrevista.</p>
             </div>
+        </section>
+    </main>
 
+    <!-- CONTACTO -->
+    <footer class="field field--wine contact" id="contacto">
+        <div class="field__inner">
+            <div class="rail"><span class="rail__fill"></span></div>
+            <h2 class="section-title node node--large">Conversemos</h2>
+            <p class="lead">Busco un equipo donde seguir creciendo en desarrollo de producto e IA aplicada.</p>
+            <div class="actions">
+                <a class="button" href="mailto:cestefania.ap@gmail.com">cestefania.ap@gmail.com</a>
+                <a class="button button--outline" href="https://www.linkedin.com/in/caterinne-avenda%C3%B1o-peredo-1105042ba/">LinkedIn</a>
+                <a class="button button--outline" href="https://github.com/caterinne">GitHub</a>
+            </div>
         </div>
-    </section>
-
-
-
-    <!-- PROYECTO 1 -->
-    <section class="project fade-in">
-        <h2>
-            <i data-lucide="globe" class="proj-icon"></i>
-            Proyecto Web 1 — Inventario & Finanzas
-        </h2>
-
-        <div class="carousel" data-project="1">
-            <button class="prev">❮</button>
-            <div class="carousel-track">
-                <img src="img/proyecto1/1.png" class="zoom-img">
-                <img src="img/proyecto1/2.png" class="zoom-img">
-                <img src="img/proyecto1/3.png" class="zoom-img">
-            </div>
-            <button class="next">❯</button>
-        </div>
-
-        <p class="description">
-            Plataforma para florería que permite gestionar inventario, ventas, gastos y reportes financieros.
-            Utiliza Firebase Authentication, Firestore y Angular.
-        </p>
-    </section>
-
-
-    <!-- PROYECTO 2 -->
-    <section class="project fade-in">
-        <h2>
-            <i data-lucide="globe" class="proj-icon"></i>
-            Proyecto Web 2 — Gestor de Convenios
-        </h2>
-
-        <div class="carousel" data-project="2">
-            <button class="prev">❮</button>
-            <div class="carousel-track">
-                <img src="img/proyecto2/1.png" class="zoom-img">
-                <img src="img/proyecto2/2.png" class="zoom-img">
-                <img src="img/proyecto2/3.png" class="zoom-img">
-            </div>
-            <button class="next">❯</button>
-        </div>
-
-        <p class="description">
-            Sistema creado para la ORI-UCM para reemplazar la gestión manual en Excel.
-            Incluye API Node.js + MongoDB + interfaz moderna React.
-        </p>
-    </section>
-
-
-    <!-- PROYECTO 3 -->
-    <section class="project fade-in">
-        <h2>
-            <i data-lucide="globe" class="proj-icon"></i>
-            Proyecto Web 3 — Rendición de Viajes (En desarrollo)
-        </h2>
-
-        <div class="carousel" data-project="3">
-            <button class="prev">❮</button>
-            <div class="carousel-track">
-                <img src="img/proyecto3/1.png" class="zoom-img">
-                <img src="img/proyecto3/2.png" class="zoom-img">
-                <img src="img/proyecto3/3.png" class="zoom-img">
-                <img src="img/proyecto3/4.png" class="zoom-img">
-                <img src="img/proyecto3/5.png" class="zoom-img">
-                <img src="img/proyecto3/6.png" class="zoom-img">
-            </div>
-            <button class="next">❯</button>
-        </div>
-
-        <p class="description">
-            Web para digitalizar rendiciones de viajes, reemplazando formularios manuales.
-            Construido con React + Vite + Firebase.
-        </p>
-    </section>
-
-
-    <!-- PROYECTO 4 -->
-    <section class="project fade-in">
-        <h2>
-            <i data-lucide="smartphone" class="proj-icon"></i>
-            App Móvil — Inventario & Finanzas (En desarrollo)
-        </h2>
-
-        <div class="carousel mobile" data-project="4">
-            <button class="prev">❮</button>
-            <div class="carousel-track">
-                <img src="img/proyecto4/1.png" class="zoom-img">
-                <img src="img/proyecto4/2.png" class="zoom-img">
-                <img src="img/proyecto4/3.png" class="zoom-img">
-                <img src="img/proyecto4/4.png" class="zoom-img">
-                <img src="img/proyecto4/5.png" class="zoom-img">
-                <img src="img/proyecto4/6.png" class="zoom-img">
-                <img src="img/proyecto4/7.png" class="zoom-img">
-                <img src="img/proyecto4/8.png" class="zoom-img">
-                <img src="img/proyecto4/9.png" class="zoom-img">
-            </div>
-            <button class="next">❯</button>
-        </div>
-
-        <p class="description">
-            App móvil para pequeños vendedores con control de inventario, ingresos y gastos.
-            Creada con Flutter + Firebase Auth + Firestore + Storage.
-        </p>
-    </section>
-
-
-    <!-- LIGHTBOX -->
-    <div id="lightbox" class="lightbox">
-        <button id="lb-prev" class="lb-btn">❮</button>
-        <img id="lightbox-img">
-        <button id="lb-next" class="lb-btn">❯</button>
-    </div>
-
-
-    <!-- SCRIPT DEL CARRUSEL Y LIGHTBOX -->
-    <script src="script.js"></script>
-
-    <!-- 🔥 ICONOS LUCIDE (ACTIVACIÓN) -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <script>
-        lucide.createIcons();
-    </script>
-
+    </footer>
 </body>
 </html>

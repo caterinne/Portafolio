@@ -1,328 +1,472 @@
 /* ===========================================
-   TIPOGRAFÍA GLOBAL
+   BASE
 =========================================== */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600&display=swap');
-
 :root {
-    --radius: 22px;
-    --shadow-soft: 0 8px 28px rgba(15, 23, 42, 0.08);
-    --shadow-card: 0 12px 38px rgba(15, 23, 42, 0.10);
-    --shadow-hover: 0 18px 45px rgba(15, 23, 42, 0.14);
-    --border: 1px solid rgba(230, 232, 238, 0.9);
-    --text-dark: #111827;
-    --text-gray: #4b5563;
+    --wine: #6b0b2c;
+    --wine-bright: #7d0f34;
+    --blue: #1244d4;
+    --sage: #cddbbd;
+    --sage-ink: #17230f;
+    --ink: #1b1418;
+    --blush: #ffe3ea;
+    --shadow: 0 26px 60px -28px rgba(0, 0, 0, 0.65);
+
+    /* Posición de la línea y del texto dentro de cada sección */
+    --edge: 48px;
+    --rail-x: 64px;
+    --rail-width: 8px;
+    --text-x: 152px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
 }
 
 body {
     margin: 0;
-    padding: 0;
-    font-family: 'Inter', sans-serif;
-    background: #f5f6fa;
-    color: var(--text-dark);
-    overflow-x: hidden;
+    font: 19px/1.55 "Helvetica Neue", "Nimbus Sans", Arial, sans-serif;
+    background: var(--wine);
+    color: #fff;
+    -webkit-font-smoothing: antialiased;
 }
 
-
-/* ===========================================
-   HEADER APPLE
-=========================================== */
-header {
-    text-align: center;
-    padding-top: 40px;
-    padding-bottom: 40px;
-    padding-left: 20px;
-    padding-right: 20px;
-    background: linear-gradient(135deg, #ffffff 0%, #eef2ff 40%, #f8eaff 100%);
-    border-bottom: var(--border);
-    box-shadow: inset 0 -3px 5px rgba(255,255,255,0.7);
-}
-
-header h1 {
-    font-size: 2.6rem;
-    font-weight: 600;
+h1, h2, h3, p, ul {
     margin: 0;
-    font-family: 'Poppins', sans-serif;
 }
 
-header p {
-    margin: 8px 0 0;
-    color: var(--text-gray);
-    font-size: 1rem;
+h1, h2, h3 {
+    font-weight: 700;
+    text-wrap: balance;
 }
 
-.email {
-    font-weight: 500;
-    color: var(--text-dark);
+img, video {
+    display: block;
+    max-width: 100%;
+    height: auto;
 }
 
+a {
+    color: inherit;
+}
+
+:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: absolute;
+    left: 16px;
+    top: -80px;
+    z-index: 3;
+    padding: 12px 18px;
+    background: #fff;
+    color: var(--wine);
+}
+
+.skip-link:focus {
+    top: 16px;
+}
 
 /* ===========================================
-   SECCIÓN TARJETA APPLE
+   ENCABEZADO
 =========================================== */
-.about-section,
-.tech-section,
-.project {
-    max-width: 1050px;
-    margin: 55px auto;
-    padding: 40px 45px;
-    background: #ffffff;
-    border-radius: var(--radius);
-    border: var(--border);
-    box-shadow: var(--shadow-card);
-    opacity: 0;
-    transform: translateY(28px);
-    transition: opacity .7s ease, transform .7s ease;
-}
-
-.visible {
-    opacity: 1 !important;
-    transform: translateY(0) !important;
-}
-
-.about-title,
-.tech-title {
-    font-family: 'Poppins', sans-serif;
-    font-size: 1.8rem;
-    margin-bottom: 18px;
-}
-
-.about-text {
-    font-size: 1rem;
-    line-height: 1.7;
-    color: var(--text-gray);
-}
-
-
-/* ===========================================
-   TECNOLOGÍAS
-=========================================== */
-.tech-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 25px;
-}
-
-.tech-card {
-    background: #fafbff;
-    border: var(--border);
-    padding: 25px 22px;
-    border-radius: 18px;
-    box-shadow: var(--shadow-soft);
-    transition: 0.25s ease;
-}
-
-.tech-card:hover {
-    box-shadow: var(--shadow-hover);
-    transform: translateY(-3px);
-}
-
-.tech-subtitle {
-    font-family: 'Poppins', sans-serif;
+.site-header__inner {
+    max-width: 1360px;
+    margin: auto;
+    padding: 28px var(--edge);
     display: flex;
+    justify-content: space-between;
     align-items: center;
-    gap: 10px;
-    font-size: 1.25rem;
-    color: var(--text-dark);
+    gap: 12px 24px;
+    font-weight: 700;
 }
 
-.tech-icon-title {
-    width: 22px;
-    height: 22px;
-    opacity: 0.85;
-}
-
-.tech-icons {
+.site-nav {
     display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 14px;
+    gap: 28px;
 }
 
-.tech-icon img {
-    width: 38px;
-    height: 38px;
-    opacity: 0.9;
-    transition: .22s ease;
-    cursor: pointer;
+.site-nav a {
+    padding: 10px 0;
+    text-decoration: none;
 }
 
-.tech-icon:hover img {
-    transform: scale(1.15);
-    opacity: 1;
+.site-nav a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
 }
 
-/* TOOLTIP */
-.tech-icon {
+/* ===========================================
+   CAMPOS DE COLOR
+=========================================== */
+.field {
+    position: relative;
+    overflow: hidden;
+    background: var(--field);
+    color: var(--text);
+}
+
+.field--wine  { --field: var(--wine); --text: #fff; --line: #fff; --line-soft: #945469; }
+.field--blue  { --field: var(--blue); --text: #fff; --line: #fff; --line-soft: #5478e0; }
+.field--sage  { --field: var(--sage); --text: var(--sage-ink); --line: var(--sage-ink); --line-soft: #9aa88c; }
+.field--white { --field: #fff; --text: var(--ink); --line: var(--wine-bright); --line-soft: #dbbcc6; }
+
+.field__inner {
+    position: relative;
+    max-width: 1360px;
+    margin: auto;
+    padding: 112px var(--edge) 120px var(--text-x);
+}
+
+/* ===========================================
+   LA LÍNEA
+   .rail es el recorrido; .rail__fill se pinta al bajar (script.js).
+   Sin JavaScript o con movimiento reducido, queda completa.
+=========================================== */
+.rail {
+    position: absolute;
+    left: var(--rail-x);
+    top: 0;
+    bottom: 0;
+    width: var(--rail-width);
+    background: var(--line-soft);
+}
+
+.rail__fill {
+    position: absolute;
+    inset: 0;
+    background: var(--line);
+    transform-origin: top;
+}
+
+.node {
+    --node: 40px;
+    --node-border: 7px;
+    --node-y: 0.6em;
     position: relative;
 }
 
-.tech-icon::after {
-    content: attr(data-tooltip);
+.node--large {
+    --node: 56px;
+    --node-border: 8px;
+    --node-y: 0.5em;
+}
+
+.node::before {
+    content: "";
     position: absolute;
-    bottom: -37px;
-    left: 50%;
-    transform: translateX(-50%) translateY(8px);
-    background: rgba(17, 24, 39, 0.95);
-    color: white;
-    padding: 5px 10px;
-    font-size: 0.75rem;
-    border-radius: 8px;
-    opacity: 0;
-    pointer-events: none;
-    transition: all .25s ease;
-    white-space: nowrap;
+    z-index: 1;
+    width: var(--node);
+    height: var(--node);
+    left: calc(var(--rail-x) + var(--rail-width) / 2 - var(--text-x) - var(--node) / 2);
+    top: calc(var(--node-y) - var(--node) / 2);
+    border: var(--node-border) solid var(--line);
+    border-radius: 50%;
+    background: var(--field);
 }
 
-.tech-icon:hover::after {
-    opacity: 1;
-    transform: translateX(-50%) translateY(0);
+/* ===========================================
+   PRESENTACIÓN
+=========================================== */
+.hero .field__inner {
+    min-height: 760px;
+    padding-top: 56px;
+    padding-bottom: 0;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 48px;
 }
 
+.hero .rail {
+    top: 98px;
+}
+
+h1 {
+    font-size: clamp(min(44px, 11.5vw), 5.7vw, 84px);
+    line-height: 1;
+    letter-spacing: -0.045em;
+}
+
+.lead {
+    max-width: 28em;
+    margin-top: 32px;
+    font-size: 22px;
+    color: var(--blush);
+}
+
+.hero__phones {
+    position: relative;
+}
+
+.hero__phones img {
+    position: absolute;
+    width: 300px;
+    border-radius: 36px;
+    box-shadow: var(--shadow);
+}
+
+.hero__phones img:first-child {
+    left: 0;
+    top: 150px;
+}
+
+.hero__phones img:last-child {
+    right: 0;
+    top: 30px;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 36px;
+}
+
+.button {
+    padding: 14px 24px;
+    border: 2px solid #fff;
+    background: #fff;
+    color: var(--wine);
+    font-weight: 700;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.button--outline {
+    background: none;
+    color: #fff;
+}
+
+.button:hover {
+    background: var(--blush);
+    color: var(--wine);
+}
 
 /* ===========================================
    PROYECTOS
 =========================================== */
-.proj-icon {
-    width: 20px;
-    vertical-align: middle;
-    margin-right: 10px;
-    opacity: 0.85;
+.project-name {
+    font-size: clamp(72px, 13vw, 196px);
+    line-height: 0.86;
+    letter-spacing: -0.06em;
 }
 
-.project h2 {
-    font-family: 'Poppins', sans-serif;
-    font-size: 1.55rem;
-    color: var(--text-dark);
-    margin-bottom: 22px;
+.section-title {
+    font-size: clamp(min(46px, 12vw), 6.4vw, 92px);
+    line-height: 1;
+    letter-spacing: -0.045em;
 }
 
-.description {
-    margin-top: 20px;
-    font-size: 1rem;
-    line-height: 1.7;
-    color: var(--text-gray);
+.summary {
+    max-width: 22em;
+    margin-top: 32px;
+    font-size: clamp(25px, 2.5vw, 36px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
 }
 
+.step {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 56px;
+    align-items: start;
+    margin-top: 88px;
+}
+
+.step h3 {
+    font-size: 28px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
+.step p {
+    margin-top: 12px;
+}
+
+.shot {
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+}
+
+.phones {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.phones img {
+    border-radius: 28px;
+    box-shadow: var(--shadow);
+}
+
+.shot-pair {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 230px;
+    gap: 28px;
+    align-items: end;
+}
+
+.shot-pair .shot:last-child {
+    border-radius: 28px;
+}
+
+.tech {
+    margin-top: 64px;
+    font-weight: 700;
+}
 
 /* ===========================================
-   CARRUSEL
+   EXPERIENCIA
 =========================================== */
-.carousel {
-    position: relative;
-    overflow: hidden;
-    width: 100%;
-    border-radius: 16px;
-    margin-bottom: 20px;
+.timeline {
+    margin-top: 56px;
+    padding: 0;
+    list-style: none;
 }
 
-.carousel-track {
-    display: flex;
-    transition: transform .4s ease;
+.timeline li {
+    display: grid;
+    grid-template-columns: 200px 1fr 1.3fr;
+    gap: 32px;
+    padding: 26px 0;
+    border-top: 3px solid var(--ink);
 }
 
-.carousel img {
-    width: 100%;
-    max-width: 800px;
-    margin: auto;
-    border-radius: 16px;
-    cursor: pointer;
-    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.2);
+.timeline h3 {
+    font-size: 22px;
+    line-height: 1.25;
 }
 
-/* App móvil */
-.carousel.mobile img {
-    width: 240px;
-    border-radius: 22px;
+.note {
+    max-width: 42em;
+    margin-top: 32px;
 }
-
-/* Flechas */
-.prev,
-.next {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    background: rgba(255,255,255,0.8);
-    border: none;
-    padding: 8px 12px;
-    border-radius: 999px;
-    font-size: 1.6rem;
-    cursor: pointer;
-    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.25);
-    transition: .25s ease;
-    backdrop-filter: blur(6px);
-    z-index: 10;
-}
-
-.prev:hover,
-.next:hover {
-    transform: translateY(-50%) scale(1.1);
-    background: white;
-}
-
-.prev { left: 12px; }
-.next { right: 12px; }
-
 
 /* ===========================================
-   LIGHTBOX
+   CONTACTO
 =========================================== */
-.lightbox {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(15, 23, 42, 0.92);
-    display: none;
-    justify-content: center;
-    align-items: center;
-    padding: 35px;
-    z-index: 9999;
+.contact .field__inner {
+    padding-bottom: 112px;
 }
 
-.lightbox img {
-    max-width: 88%;
-    max-height: 88%;
-    border-radius: 16px;
-    box-shadow: 0 14px 45px rgba(0,0,0,0.55);
+.contact .rail {
+    bottom: auto;
+    height: 152px;
 }
-
-.lb-btn {
-    position: absolute;
-    top: 50%;
-    font-size: 2.3rem;
-    color: #fff;
-    background: rgba(255,255,255,0.15);
-    border: none;
-    padding: 10px 18px;
-    border-radius: 999px;
-    cursor: pointer;
-    transition: .25s ease;
-}
-
-.lb-btn:hover {
-    background: rgba(255,255,255,0.35);
-    transform: translateY(-50%) scale(1.1);
-}
-
-#lb-prev { left: 4%; }
-#lb-next { right: 4%; }
-
 
 /* ===========================================
-   RESPONSIVE
+   TELÉFONO Y TABLETA
 =========================================== */
-@media (max-width: 800px) {
-    header h1 { font-size: 2rem; }
-
-    .about-section,
-    .tech-section,
-    .project {
-        padding: 26px;
-        margin: 35px 16px;
+@media (max-width: 900px) {
+    :root {
+        --edge: 22px;
+        --rail-x: 20px;
+        --rail-width: 6px;
+        --text-x: 58px;
     }
 
-    .tech-subtitle { font-size: 1.1rem; }
+    .site-header__inner {
+        padding-block: 20px;
+        flex-wrap: wrap;
+    }
 
-    .carousel.mobile img { width: 180px; }
+    .site-nav {
+        flex-wrap: wrap;
+        gap: 0 16px;
+        font-size: 17px;
+    }
+
+    .field__inner {
+        padding-top: 72px;
+        padding-bottom: 80px;
+    }
+
+    .node {
+        --node: 28px;
+        --node-border: 5px;
+    }
+
+    .node--large {
+        --node: 38px;
+        --node-border: 6px;
+    }
+
+    .hero .field__inner {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: 0;
+        padding-top: 24px;
+    }
+
+    .hero .rail {
+        top: 46px;
+    }
+
+    .hero__phones {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 220px));
+        gap: 18px;
+        padding-bottom: 32px;
+    }
+
+    .hero__phones img {
+        position: static;
+        width: 100%;
+        border-radius: 20px;
+    }
+
+    .hero__phones img:first-child {
+        margin-top: 60px;
+    }
+
+    .step {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+        margin-top: 64px;
+    }
+
+    .button {
+        padding-inline: 12px;
+        font-size: 17px;
+    }
+
+    .phones {
+        gap: 10px;
+    }
+
+    .phones img {
+        border-radius: 14px;
+    }
+
+    .shot-pair {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .shot-pair .shot:last-child {
+        width: 62%;
+    }
+
+    .timeline li {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 6px;
+    }
+
+    .contact .rail {
+        height: 96px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 }
